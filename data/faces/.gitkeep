@@ -1,0 +1,2 @@
+# This file ensures the faces directory is tracked by git
+# Face training images are excluded via .gitignore for privacy
