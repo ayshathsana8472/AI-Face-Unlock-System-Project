@@ -173,8 +173,8 @@ Ensure you have **Python 3.8+** installed on your system.
 ### 📦 Step 1: Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/ai-face-unlock-system.git
-cd ai-face-unlock-system
+git clone https://github.com/ayshathsana8472/AI-Face-Unlock-System-Project.git
+cd AI-Face-Unlock-System-Project
 ```
 
 ### 🔧 Step 2: Install Dependencies
@@ -586,8 +586,8 @@ If you find this project useful, please consider giving it a star! ⭐
 
 Have questions or suggestions? Feel free to reach out!
 
-[![GitHub Issues](https://img.shields.io/badge/GitHub-Issues-red?style=for-the-badge&logo=github)](https://github.com/yourusername/ai-face-unlock-system/issues)
-[![GitHub Discussions](https://img.shields.io/badge/GitHub-Discussions-green?style=for-the-badge&logo=github)](https://github.com/yourusername/ai-face-unlock-system/discussions)
+[![GitHub Issues](https://img.shields.io/badge/GitHub-Issues-red?style=for-the-badge&logo=github)](https://github.com/ayshathsana8472/AI-Face-Unlock-System-Project/issues)
+[![GitHub Discussions](https://img.shields.io/badge/GitHub-Discussions-green?style=for-the-badge&logo=github)](https://github.com/ayshathsana8472/AI-Face-Unlock-System-Project/discussions)
 
 ---
 
